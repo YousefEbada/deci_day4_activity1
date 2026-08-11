@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cause or Symptom?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <span class="tag">DAY 4 • ACTIVITY 1</span>
+      <h1>Cause or Symptom?</h1>
+      <p>Understand the problem before thinking about solutions.</p>
+    </div>
+
+    <div class="progress">
+      <span id="progressText">0 / 8 classified</span>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- STEP 1 -->
+    <section class="card">
+      <div class="section-title">
+        <span>1</span>
+        <div>
+          <h2>Read the School Issue</h2>
+          <p>Read all cards once before sorting them.</p>
+        </div>
+      </div>
+
+      <div class="issue-box">
+        <strong>School Issue:</strong>
+        <p>
+          Students are often not completing their group project tasks
+          on time, which causes delays and incomplete projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="card">
+      <div class="section-title">
+        <span>2</span>
+        <div>
+          <h2>Sort the Cards</h2>
+          <p>
+            Decide whether each card is a Symptom, Possible Cause,
+            or Contributing Factor.
+          </p>
+        </div>
+      </div>
+
+      <div id="cardsContainer" class="cards-grid"></div>
+
+      <button id="checkClassification" class="primary-btn">
+        Check Classification
+      </button>
+
+      <div id="classificationResult"></div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="card">
+      <div class="section-title">
+        <span>3</span>
+        <div>
+          <h2>Connect Causes to Symptoms</h2>
+          <p>
+            For each possible cause, choose the symptom it may explain.
+          </p>
+        </div>
+      </div>
+
+      <div id="connectionsContainer"></div>
+
+      <button id="checkConnections" class="primary-btn">
+        Check Connections
+      </button>
+
+      <div id="connectionResult"></div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="card">
+      <div class="section-title">
+        <span>4</span>
+        <div>
+          <h2>Write the Problem Statement</h2>
+          <p>
+            Include the affected group, situation and effect.
+          </p>
+        </div>
+      </div>
+
+      <div class="statement-grid">
+
+        <div>
+          <label>Affected Group</label>
+          <input
+            id="affectedGroup"
+            type="text"
+            placeholder="Who is affected?"
+          />
+        </div>
+
+        <div>
+          <label>Situation</label>
+          <input
+            id="situation"
+            type="text"
+            placeholder="What is happening?"
+          />
+        </div>
+
+        <div>
+          <label>Effect</label>
+          <input
+            id="effect"
+            type="text"
+            placeholder="What is the effect?"
+          />
+        </div>
+
+      </div>
+
+      <button id="generateStatement" class="primary-btn">
+        Generate Problem Statement
+      </button>
+
+      <div id="statementOutput" class="statement-output"></div>
+    </section>
+
+  </main>
+
+  <div id="successMessage" class="success-message">
+    🎉 Great work! You completed Activity 1.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
